@@ -664,9 +664,13 @@
     "source": "1 Source/Lips/Glossy/Mouth.png",
     "alpha": "Alpha/Lips/Glossy/Mouth.png"
   },
-  "Emotes/Starlight Transparent 1.png": {
-    "source": "1 Source/Emotes/Starlight Transparent 1.png",
-    "alpha": "Alpha/Emotes/Starlight Transparent 1.png"
+  "Emotes/Face Overlays.png": {
+    "source": "1 Source/Emotes/Face Overlays.png",
+    "alpha": "Alpha/Emotes/Face Overlays.png"
+  },
+  "Emotes/Tear Coverage.png": {
+    "source": "1 Source/Emotes/Tear Coverage.png",
+    "constant": 255
   },
   "Masks/Emote Matcap Mask.png": {
     "source": "1 Source/Masks/Emote Matcap Mask.png",
@@ -691,10 +695,6 @@
   },
   "Normals/Tongue Normal UV1.png": {
     "source": "1 Source/Normals/Tongue Normal UV1.png",
-    "constant": 255
-  },
-  "Emotes/Tear Coverage.png": {
-    "source": "1 Source/Emotes/Tear Coverage.png",
     "constant": 255
   }
 }

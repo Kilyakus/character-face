@@ -74,7 +74,7 @@ def masks(m):
  A='Eyebrow - Eye Creases/';B='Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/'
  data=dict(Skin=skin,Edge=edge,Sclera=alpha('Eyes - Color/Eye Whites'),SurfaceOpacity=art.getchannel('A'),LashShape=shapes['LashShape'],BrowShape=shapes['BrowShape'],RightEye=r,LeftEye=l,NeutralLuminance=ImageChops.multiply(f,intensity),LashOpacity=ImageChops.multiply(alpha('Eyelash/Dark'),shapes['LashShape']),BrowOpacity=alpha(A+'Eyebrow'),LipColor=alpha('Lips/Glossy/Lips'),NaturalBlush=alpha('Maleup/Blush'),ShadowCorner=alpha('Maleup/Eye Shadow Corner'),ShadowFull=alpha('Maleup/Eye Shadow Full'),LashGradient=alpha(B+'Lash Lighter'),InnerLash=alpha(B+'Inner Lash'),LashLight=alpha('Eyelash/Highlight'),BrowGradient=alpha(A+'Gradient'),BrowDetails=alpha(A+'Eyebrow Detail'),Crease=alpha(A+'Eyelid Crease'))
  # Reproject original emote transparency using stored mesh triangles.
- srcA=np.asarray(Image.open(src/'Emotes/Starlight Transparent 1.png').getchannel('A'));W,H=1600,700
+ srcA=np.asarray(Image.open(src/'Emotes/Face Overlays.png').getchannel('A'));W,H=1600,700
  for j,tri in enumerate(load(layout/'BlushUV.json')):
   layer=np.zeros((H,W),'uint8')
   for points in tri:
@@ -82,6 +82,7 @@ def masks(m):
    if abs(np.linalg.det(mat))<1e-7:continue
    x,y=np.floor(points[:,0].min(0)).astype(int);X,Y=np.ceil(points[:,0].max(0)).astype(int);yy,xx=np.mgrid[max(y,0):min(H,Y),max(x,0):min(W,X)];u,v=np.linalg.inv(mat)@(np.stack([xx.ravel(),yy.ravel()])+.5-a[:,None]);ok=(u>=-1e-6)&(v>=-1e-6)&(u+v<=1.000001);iy,ix=yy.ravel()[ok],xx.ravel()[ok];s=points[:,1].T@np.array([1-u[ok]-v[ok],u[ok],v[ok]]);val=map_coordinates(srcA,[(1-s[1])*len(srcA)-.5,s[0]*srcA.shape[1]-.5],order=1) if j<2 else 165;layer[iy,ix]=np.maximum(layer[iy,ix],val)
   data[['Cheeks','Bridge','Hatching'][j]]=Image.fromarray(gaussian_filter(layer,1.2) if j==2 else layer)
+
  for n,i in data.items():png(i,c/(n+'.png'))
  # Separate intensity and colour ratios. Runtime does not read source artwork.
  rgb=np.asarray(art)[:,:,:3];peak=rgb.max(2);ratio=rgb.astype('f')/np.maximum(peak[:,:,None],1);png(byte(ratio),d/'Pigment.png');png(eye,d/'Iris.png');png(face,d/'Skin.png');png(f,d/'Features.png');png(intensity,d/'Tone.png')
