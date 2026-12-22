@@ -1,0 +1,613 @@
+[
+  {
+    "name": "Skin Tone",
+    "op": "norm",
+    "strength": 255,
+    "clip": false,
+    "nodes": [
+      {
+        "name": "Skin Tone/1",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Skin Tone/Center Lighten - Keep on Top",
+        "op": "norm",
+        "strength": 26,
+        "clip": false
+      }
+    ],
+    "mask": null
+  },
+  {
+    "name": "Face Shadow Control",
+    "op": "mul",
+    "strength": 255,
+    "clip": false,
+    "nodes": [
+      {
+        "name": "Face Shadow Control/Shadow",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Face Shadow Control/Lighter",
+        "op": "scrn",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Face Shadow Control/Eyelid Shadow",
+        "op": "norm",
+        "strength": 140,
+        "clip": false
+      },
+      {
+        "name": "Face Shadow Control/Eyebrow Shadow",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      }
+    ],
+    "mask": null
+  },
+  {
+    "name": "Eyebrow - Eye Creases",
+    "op": "mul",
+    "strength": 255,
+    "clip": false,
+    "nodes": [
+      {
+        "name": "Eyebrow - Eye Creases/Eye Crase",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Eyebrow - Eye Creases/Eyelid Crease",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Eyebrow - Eye Creases/Eyebrow",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Eyebrow - Eye Creases/Gradient",
+        "op": "norm",
+        "strength": 255,
+        "clip": true
+      },
+      {
+        "name": "Eyebrow - Eye Creases/Eyebrow Detail",
+        "op": "lddg",
+        "strength": 255,
+        "clip": false
+      }
+    ],
+    "mask": null
+  },
+  {
+    "name": "Maleup",
+    "op": "pass",
+    "strength": 255,
+    "clip": false,
+    "nodes": [
+      {
+        "name": "Maleup/Blush",
+        "op": "lbrn",
+        "strength": 110,
+        "clip": false
+      },
+      {
+        "name": "Maleup/Eyeliner",
+        "op": "mul",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Maleup/Eyebag",
+        "op": "mul",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Maleup/Bottom Line",
+        "op": "mul",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Maleup/Eyelid Shine",
+        "op": "lddg",
+        "strength": 128,
+        "clip": false
+      },
+      {
+        "name": "Maleup/Highlight",
+        "op": "lddg",
+        "strength": 153,
+        "clip": false
+      }
+    ],
+    "mask": null
+  },
+  {
+    "name": "Lips",
+    "op": "pass",
+    "strength": 230,
+    "clip": false,
+    "nodes": [
+      {
+        "name": "Lips/Glossy",
+        "op": "pass",
+        "strength": 255,
+        "clip": false,
+        "nodes": [
+          {
+            "name": "Lips/Glossy/Lips",
+            "op": "mul",
+            "strength": 255,
+            "clip": false
+          },
+          {
+            "name": "Lips/Glossy/Mouth",
+            "op": "mul",
+            "strength": 255,
+            "clip": false
+          },
+          {
+            "name": "Lips/Glossy/Highlight",
+            "op": "lddg",
+            "strength": 51,
+            "clip": false
+          }
+        ],
+        "mask": null
+      }
+    ],
+    "mask": null
+  },
+  {
+    "name": "Nose",
+    "op": "pass",
+    "strength": 255,
+    "clip": false,
+    "nodes": [
+      {
+        "name": "Nose/Nose",
+        "op": "pass",
+        "strength": 255,
+        "clip": false,
+        "nodes": [
+          {
+            "name": "Nose/Nose/Shadow",
+            "op": "lbrn",
+            "strength": 89,
+            "clip": false
+          },
+          {
+            "name": "Nose/Nose/Shadow 1",
+            "op": "mul",
+            "strength": 89,
+            "clip": false
+          },
+          {
+            "name": "Nose/Nose/Nostril",
+            "op": "mul",
+            "strength": 255,
+            "clip": false
+          },
+          {
+            "name": "Nose/Nose/Highlight",
+            "op": "lddg",
+            "strength": 64,
+            "clip": false
+          }
+        ],
+        "mask": null
+      }
+    ],
+    "mask": null
+  },
+  {
+    "name": "Eyelash",
+    "op": "pass",
+    "strength": 255,
+    "clip": false,
+    "nodes": [
+      {
+        "name": "Eyelash/Soft Glow Color",
+        "op": "mul",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Eyelash/Gradient - Enable One Folder",
+        "op": "norm",
+        "strength": 255,
+        "clip": false,
+        "nodes": [
+          {
+            "name": "Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow",
+            "op": "norm",
+            "strength": 255,
+            "clip": false,
+            "nodes": [
+              {
+                "name": "Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/Lash Darker",
+                "op": "norm",
+                "strength": 255,
+                "clip": false
+              },
+              {
+                "name": "Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/Lash Lighter",
+                "op": "norm",
+                "strength": 255,
+                "clip": false
+              },
+              {
+                "name": "Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/Inner Lash",
+                "op": "norm",
+                "strength": 255,
+                "clip": false
+              }
+            ],
+            "mask": "Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/_mask.png"
+          }
+        ],
+        "mask": null
+      },
+      {
+        "name": "Eyelash/Red Tint",
+        "op": "norm",
+        "strength": 255,
+        "clip": true
+      },
+      {
+        "name": "Eyelash/Highlight",
+        "op": "lddg",
+        "strength": 153,
+        "clip": false
+      }
+    ],
+    "mask": "Eyelash/_mask.png"
+  },
+  {
+    "name": "Eyes - Color",
+    "op": "pass",
+    "strength": 255,
+    "clip": false,
+    "nodes": [
+      {
+        "name": "Eyes - Color/Eye Whites",
+        "op": "lddg",
+        "strength": 166,
+        "clip": false
+      },
+      {
+        "name": "Eyes - Color/Eye Whites Shadow",
+        "op": "mul",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Eyes - Color/Highlights",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Eyes - Color/Abbreviation",
+        "op": "norm",
+        "strength": 255,
+        "clip": true
+      },
+      {
+        "name": "Eyes - Color/Eye Colors - Enable one at a time",
+        "op": "norm",
+        "strength": 255,
+        "clip": false,
+        "nodes": [
+          {
+            "name": "Eyes - Color/Eye Colors - Enable one at a time/Gradient - Keep at bottom",
+            "op": "norm",
+            "strength": 255,
+            "clip": false
+          },
+          {
+            "name": "Eyes - Color/Eye Colors - Enable one at a time/Colors 1",
+            "op": "pass",
+            "strength": 255,
+            "clip": false,
+            "nodes": [
+              {
+                "name": "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Blue",
+                "op": "norm",
+                "strength": 255,
+                "clip": false
+              }
+            ],
+            "mask": null
+          },
+          {
+            "name": "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top",
+            "op": "pass",
+            "strength": 255,
+            "clip": false,
+            "nodes": [
+              {
+                "name": "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Red Glow",
+                "op": "sLit",
+                "strength": 191,
+                "clip": false
+              },
+              {
+                "name": "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Outline",
+                "op": "lbrn",
+                "strength": 255,
+                "clip": false
+              },
+              {
+                "name": "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Bottom Glow",
+                "op": "lite",
+                "strength": 89,
+                "clip": false
+              },
+              {
+                "name": "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Detail Inner",
+                "op": "lite",
+                "strength": 77,
+                "clip": false
+              },
+              {
+                "name": "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Detail Inner (2)",
+                "op": "lddg",
+                "strength": 87,
+                "clip": false
+              },
+              {
+                "name": "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Top Highlight",
+                "op": "over",
+                "strength": 255,
+                "clip": false
+              },
+              {
+                "name": "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Top Glow",
+                "op": "lite",
+                "strength": 128,
+                "clip": false
+              },
+              {
+                "name": "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Highlight Reflections",
+                "op": "lite",
+                "strength": 255,
+                "clip": false
+              },
+              {
+                "name": "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Tiny Highlight",
+                "op": "norm",
+                "strength": 255,
+                "clip": false
+              }
+            ],
+            "mask": null
+          }
+        ],
+        "mask": "Eyes - Color/Eye Colors - Enable one at a time/_mask.png"
+      }
+    ],
+    "mask": "Eyes - Color/_mask.png"
+  },
+  {
+    "name": "Mouth",
+    "op": "pass",
+    "strength": 255,
+    "clip": false,
+    "nodes": [
+      {
+        "name": "Mouth/Teeth",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Mouth/Shadow",
+        "op": "norm",
+        "strength": 255,
+        "clip": true
+      },
+      {
+        "name": "Mouth/Tongue",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Mouth/Highlight",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Mouth/Inner Mouth",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      }
+    ],
+    "mask": null
+  },
+  {
+    "name": "Emotes",
+    "op": "pass",
+    "strength": 255,
+    "clip": false,
+    "nodes": [
+      {
+        "name": "Emotes/Star",
+        "op": "norm",
+        "strength": 255,
+        "clip": false,
+        "nodes": [
+          {
+            "name": "Emotes/Star/Star",
+            "op": "norm",
+            "strength": 255,
+            "clip": false
+          },
+          {
+            "name": "Emotes/Star/Grad",
+            "op": "norm",
+            "strength": 255,
+            "clip": true
+          },
+          {
+            "name": "Emotes/Star/Border",
+            "op": "mul",
+            "strength": 105,
+            "clip": true
+          }
+        ],
+        "mask": null
+      },
+      {
+        "name": "Emotes/Heart",
+        "op": "norm",
+        "strength": 255,
+        "clip": false,
+        "nodes": [
+          {
+            "name": "Emotes/Heart/Heart",
+            "op": "norm",
+            "strength": 255,
+            "clip": false
+          },
+          {
+            "name": "Emotes/Heart/Grad",
+            "op": "norm",
+            "strength": 255,
+            "clip": true
+          },
+          {
+            "name": "Emotes/Heart/Border",
+            "op": "mul",
+            "strength": 61,
+            "clip": true
+          }
+        ],
+        "mask": null
+      },
+      {
+        "name": "Emotes/Flower",
+        "op": "norm",
+        "strength": 255,
+        "clip": false,
+        "nodes": [
+          {
+            "name": "Emotes/Flower/Flower",
+            "op": "norm",
+            "strength": 255,
+            "clip": false
+          },
+          {
+            "name": "Emotes/Flower/Grad",
+            "op": "norm",
+            "strength": 255,
+            "clip": true
+          },
+          {
+            "name": "Emotes/Flower/Border",
+            "op": "mul",
+            "strength": 61,
+            "clip": true
+          }
+        ],
+        "mask": null
+      },
+      {
+        "name": "Emotes/Swirl",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Emotes/Anger",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Emotes/Quest Blush",
+        "op": "norm",
+        "strength": 255,
+        "clip": false
+      },
+      {
+        "name": "Emotes/Sweat",
+        "op": "pass",
+        "strength": 255,
+        "clip": false,
+        "nodes": [
+          {
+            "name": "Emotes/Sweat/Shadow",
+            "op": "mul",
+            "strength": 128,
+            "clip": false
+          },
+          {
+            "name": "Emotes/Sweat/Shadow 1",
+            "op": "mul",
+            "strength": 64,
+            "clip": false
+          },
+          {
+            "name": "Emotes/Sweat/Shadow Border",
+            "op": "mul",
+            "strength": 153,
+            "clip": false
+          },
+          {
+            "name": "Emotes/Sweat/Highlight",
+            "op": "lddg",
+            "strength": 13,
+            "clip": false
+          },
+          {
+            "name": "Emotes/Sweat/Highlight 1",
+            "op": "lddg",
+            "strength": 102,
+            "clip": false
+          },
+          {
+            "name": "Emotes/Sweat/Layer 1",
+            "op": "lddg",
+            "strength": 51,
+            "clip": false
+          }
+        ],
+        "mask": null
+      }
+    ],
+    "mask": null
+  },
+  {
+    "name": "Brightness Correction Center",
+    "op": "mul",
+    "strength": 255,
+    "clip": false,
+    "nodes": [],
+    "mask": null
+  },
+  {
+    "name": "Border",
+    "op": "norm",
+    "strength": 255,
+    "clip": false
+  }
+]

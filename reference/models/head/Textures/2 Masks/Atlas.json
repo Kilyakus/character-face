@@ -1,0 +1,173 @@
+{
+  "surface": {
+    "x": 0,
+    "y": 0,
+    "box": [
+      0,
+      0,
+      2048,
+      2048
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "channels": [
+      "Skin",
+      "Edge",
+      "Sclera"
+    ]
+  },
+  "alpha": {
+    "x": 0,
+    "y": 2048,
+    "box": [
+      0,
+      0,
+      2048,
+      2048
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "channels": [
+      "SurfaceOpacity",
+      "LashShape",
+      "BrowShape"
+    ]
+  },
+  "features0": {
+    "x": 2080,
+    "y": 24,
+    "box": [
+      674,
+      213,
+      1364,
+      1688
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "channels": [
+      "LashOpacity",
+      "BrowOpacity",
+      "LipColor"
+    ]
+  },
+  "features1": {
+    "x": 2080,
+    "y": 1540,
+    "box": [
+      240,
+      1140,
+      1810,
+      1840
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "channels": [
+      "NaturalBlush",
+      "ShadowCorner",
+      "ShadowFull"
+    ]
+  },
+  "features2": {
+    "x": 2850,
+    "y": 50,
+    "box": [
+      674,
+      320,
+      1378,
+      688
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "channels": [
+      "LashGradient",
+      "InnerLash",
+      "LashLight"
+    ]
+  },
+  "features3": {
+    "x": 2850,
+    "y": 530,
+    "box": [
+      757,
+      121,
+      1259,
+      501
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "channels": [
+      "BrowGradient",
+      "BrowDetails",
+      "Crease"
+    ]
+  },
+  "iris": {
+    "x": 2052,
+    "y": 3340,
+    "box": [
+      21,
+      25,
+      2028,
+      719
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "channels": [
+      "RightEye",
+      "LeftEye",
+      null
+    ]
+  },
+  "emotion": {
+    "x": 2090,
+    "y": 2300,
+    "box": [
+      128,
+      104,
+      1436,
+      581
+    ],
+    "size": [
+      1600,
+      700
+    ],
+    "channels": [
+      "Cheeks",
+      "Bridge",
+      "Hatching"
+    ]
+  },
+  "neutral": {
+    "x": 2100,
+    "y": 2900,
+    "box": [
+      680,
+      263,
+      1358,
+      673
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "channels": [
+      "NeutralLuminance",
+      null,
+      null
+    ]
+  }
+}

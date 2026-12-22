@@ -1,0 +1,281 @@
+{
+  "Border.png": "1 Source/Border.png",
+  "Brightness Correction Center/Anime Nose/Nose Dot.png": "1 Source/Brightness Correction Center/Anime Nose/Nose Dot.png",
+  "Brightness Correction Center/Bottom Lash Line.png": "1 Source/Brightness Correction Center/Bottom Lash Line.png",
+  "Brightness Correction Center/Eye Bag Crease.png": "1 Source/Brightness Correction Center/Eye Bag Crease.png",
+  "Brightness Correction Center/Eye Creases.png": "1 Source/Brightness Correction Center/Eye Creases.png",
+  "Brightness Correction Center/Eyelash.png": "1 Source/Brightness Correction Center/Eyelash.png",
+  "Brightness Correction Center/Eyeliner.png": "1 Source/Brightness Correction Center/Eyeliner.png",
+  "Brightness Correction Center/Glossy Lips/Lips Copy.png": "1 Source/Brightness Correction Center/Glossy Lips/Lips Copy.png",
+  "Brightness Correction Center/Glossy Lips/Mouth Copy.png": "1 Source/Brightness Correction Center/Glossy Lips/Mouth Copy.png",
+  "Brightness Correction Center/Glossy Lips/Upper Lip Copy.png": "1 Source/Brightness Correction Center/Glossy Lips/Upper Lip Copy.png",
+  "Brightness Correction Center/Regualar Nose/Nose.png": "1 Source/Brightness Correction Center/Regualar Nose/Nose.png",
+  "Brightness Correction Center/Regualar Nose/Nostril.png": "1 Source/Brightness Correction Center/Regualar Nose/Nostril.png",
+  "Brightness Correction Center/Upper Lip.png": "1 Source/Brightness Correction Center/Glossy Lips/Upper Lip Copy.png",
+  "Emotes/Anger.png": "1 Source/Emotes/Anger.png",
+  "Emotes/Flower/Border.png": "1 Source/Emotes/Flower/Border.png",
+  "Emotes/Flower/Flower.png": "1 Source/Emotes/Flower/Flower.png",
+  "Emotes/Flower/Grad.png": "1 Source/Emotes/Flower/Grad.png",
+  "Emotes/Heart/Border.png": "1 Source/Emotes/Heart/Border.png",
+  "Emotes/Heart/Grad.png": "1 Source/Emotes/Heart/Grad.png",
+  "Emotes/Heart/Heart.png": "1 Source/Emotes/Heart/Heart.png",
+  "Emotes/Quest Blush.png": "1 Source/Emotes/Quest Blush.png",
+  "Emotes/Star/Border.png": "1 Source/Emotes/Star/Border.png",
+  "Emotes/Star/Grad.png": "1 Source/Emotes/Star/Grad.png",
+  "Emotes/Star/Star.png": "1 Source/Emotes/Star/Star.png",
+  "Emotes/Sweat/Highlight 1.png": "1 Source/Emotes/Sweat/Highlight 1.png",
+  "Emotes/Sweat/Highlight.png": "1 Source/Emotes/Sweat/Highlight.png",
+  "Emotes/Sweat/Layer 1.png": "1 Source/Emotes/Sweat/Layer 1.png",
+  "Emotes/Sweat/Shadow 1.png": "1 Source/Emotes/Sweat/Shadow 1.png",
+  "Emotes/Sweat/Shadow Border.png": "1 Source/Emotes/Sweat/Shadow Border.png",
+  "Emotes/Sweat/Shadow.png": "1 Source/Emotes/Sweat/Shadow.png",
+  "Emotes/Swirl.png": "1 Source/Emotes/Swirl.png",
+  "Eyebrow - Eye Creases/Eye Crase.png": "1 Source/Eyebrow - Eye Creases/Eye Crase.png",
+  "Eyebrow - Eye Creases/Eyebrow Detail.png": "1 Source/Eyebrow - Eye Creases/Eyebrow Detail.png",
+  "Eyebrow - Eye Creases/Eyebrow.png": "1 Source/Eyebrow - Eye Creases/Eyebrow.png",
+  "Eyebrow - Eye Creases/Eyelid Crease.png": "1 Source/Eyebrow - Eye Creases/Eyelid Crease.png",
+  "Eyebrow - Eye Creases/Gradient.png": "1 Source/Eyebrow - Eye Creases/Gradient.png",
+  "Eyelash/Colored Inner Lash.png": "1 Source/Eyelash/Colored Inner Lash.png",
+  "Eyelash/Dark.png": "1 Source/Eyelash/Dark.png",
+  "Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Inner Lash Copy.png": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Inner Lash Copy.png",
+  "Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Darker Copy.png": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Darker Copy.png",
+  "Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Lighter Copy.png": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Lighter Copy.png",
+  "Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/_mask.png": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/_mask.png",
+  "Eyelash/Gradient - Enable One Folder/Gradient - No Glow/Inner Lash Copy 2.png": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - No Glow/Inner Lash Copy 2.png",
+  "Eyelash/Gradient - Enable One Folder/Gradient - No Glow/Lash Darker Copy 2.png": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - No Glow/Lash Darker Copy 2.png",
+  "Eyelash/Gradient - Enable One Folder/Gradient - No Glow/Lash Lighter Copy 2.png": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - No Glow/Lash Lighter Copy 2.png",
+  "Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/Inner Lash.png": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Inner Lash Copy.png",
+  "Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/Lash Darker.png": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Darker Copy.png",
+  "Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/Lash Lighter.png": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Lighter Copy.png",
+  "Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/_mask.png": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/_mask.png",
+  "Eyelash/Highlight.png": "1 Source/Eyelash/Highlight.png",
+  "Eyelash/Red Tint.png": "1 Source/Eyelash/Red Tint.png",
+  "Eyelash/Soft Glow Color.png": "1 Source/Eyelash/Soft Glow Color.png",
+  "Eyelash/White.png": "1 Source/Eyelash/White.png",
+  "Eyelash/_mask.png": "1 Source/Eyelash/_mask.png",
+  "Eyes - Color/Abbreviation.png": "1 Source/Eyes - Color/Abbreviation.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Black.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Black.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Blue.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Blue.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Bluish Purple.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Bluish Purple.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Brown Purple.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Brown Purple.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Brown.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Brown.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Deep Brown.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Deep Brown.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Golden.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Golden.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Green.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Green.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Magenta.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Magenta.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Purple.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Purple.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Red.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Red.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Sea Green.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Sea Green.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Turuoise.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Turuoise.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Twilight.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Twilight.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/White.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/White.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Yellow Green.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Yellow Green.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Amber.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Amber.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Black.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Black.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Blue.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Blue.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Bluish Purple.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Bluish Purple.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Brown Purple.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Brown Purple.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Brown.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Brown.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Deep Brown.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Deep Brown.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Golden.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Golden.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Green.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Green.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Magenta.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Magenta.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Purple.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Purple.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Red.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Red.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Sea Green.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Sea Green.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Turuoise.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Turuoise.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Twilight.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Twilight.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/White.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/White.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Yellow Green.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Yellow Green.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Bottom Glow.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Bottom Glow.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Detail Inner (2).png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Detail Inner (2).png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Detail Inner.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Detail Inner.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Highlight Reflections.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Highlight Reflections.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Outline.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Outline.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Red Glow.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Red Glow.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Tiny Highlight.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Tiny Highlight.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Top Glow.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Top Glow.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Top Highlight.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Top Highlight.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/Gradient - Keep at bottom.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Gradient - Keep at bottom.png",
+  "Eyes - Color/Eye Colors - Enable one at a time/_mask.png": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/_mask.png",
+  "Eyes - Color/Eye Whites Shadow.png": "1 Source/Eyes - Color/Eye Whites Shadow.png",
+  "Eyes - Color/Eye Whites.png": "1 Source/Eyes - Color/Eye Whites.png",
+  "Eyes - Color/Highlights.png": "1 Source/Eyes - Color/Highlights.png",
+  "Eyes - Color/_mask.png": "1 Source/Eyes - Color/_mask.png",
+  "Face Shadow Control/Darker.png": "1 Source/Face Shadow Control/Darker.png",
+  "Face Shadow Control/Darkest.png": "1 Source/Face Shadow Control/Darkest.png",
+  "Face Shadow Control/Eyebrow Shadow.png": "1 Source/Face Shadow Control/Eyebrow Shadow.png",
+  "Face Shadow Control/Eyelid Shadow.png": "1 Source/Face Shadow Control/Eyelid Shadow.png",
+  "Face Shadow Control/Lighter.png": "1 Source/Face Shadow Control/Lighter.png",
+  "Face Shadow Control/Lightest.png": "1 Source/Face Shadow Control/Lightest.png",
+  "Face Shadow Control/Shadow.png": "1 Source/Face Shadow Control/Shadow.png",
+  "Hairline.png": "1 Source/Hairline.png",
+  "Lips/Glossy/Highlight.png": "1 Source/Lips/Glossy/Highlight.png",
+  "Lips/Glossy/Lips.png": "1 Source/Brightness Correction Center/Glossy Lips/Lips Copy.png",
+  "Lips/Glossy/Mouth.png": "1 Source/Lips/Glossy/Mouth.png",
+  "Lips/Regular/Highlight.png": "1 Source/Lips/Regular/Highlight.png",
+  "Lips/Regular/Lip.png": "1 Source/Lips/Regular/Lip.png",
+  "Maleup/Blush.png": "1 Source/Maleup/Blush.png",
+  "Maleup/Bottom Line.png": "1 Source/Maleup/Bottom Line.png",
+  "Maleup/Eye Shadow Corner.png": "1 Source/Maleup/Eye Shadow Corner.png",
+  "Maleup/Eye Shadow Full.png": "1 Source/Maleup/Eye Shadow Full.png",
+  "Maleup/Eyebag.png": "1 Source/Maleup/Eyebag.png",
+  "Maleup/Eyelid Shine.png": "1 Source/Maleup/Eyelid Shine.png",
+  "Maleup/Eyeliner.png": "1 Source/Maleup/Eyeliner.png",
+  "Maleup/Highlight.png": "1 Source/Maleup/Highlight.png",
+  "Masks/Background.png": "1 Source/Masks/Background.png",
+  "Masks/Eye Emission Mask.png": "1 Source/Masks/Eye Emission Mask.png",
+  "Masks/Eye Hue Mask.png": "1 Source/Masks/Eye Hue Mask.png",
+  "Masks/Glitter Mask.png": "1 Source/Masks/Glitter Mask.png",
+  "Masks/Lip Shine.png": "1 Source/Masks/Lip Shine.png",
+  "Masks/Outline Mask.png": "1 Source/Masks/Outline Mask.png",
+  "Masks/Rim Mask Highlight.png": "1 Source/Masks/Rim Mask Highlight.png",
+  "Masks/Rim Mask.png": "1 Source/Masks/Rim Mask.png",
+  "Mouth/Highlight.png": "1 Source/Mouth/Highlight.png",
+  "Mouth/Inner Mouth.png": "1 Source/Mouth/Inner Mouth.png",
+  "Mouth/Shadow.png": "1 Source/Mouth/Shadow.png",
+  "Mouth/Teeth.png": "1 Source/Mouth/Teeth.png",
+  "Mouth/Tongue.png": "1 Source/Mouth/Tongue.png",
+  "Nose/Nose/Highlight.png": "1 Source/Nose/Nose/Highlight.png",
+  "Nose/Nose/Nostril.png": "1 Source/Nose/Nose/Nostril.png",
+  "Nose/Nose/Shadow 1.png": "1 Source/Nose/Nose/Shadow 1.png",
+  "Nose/Nose/Shadow.png": "1 Source/Nose/Nose/Shadow.png",
+  "Nose/Nose Anime/Highlight.png": "1 Source/Nose/Nose Anime/Highlight.png",
+  "Nose/Nose Anime/Nose Dot.png": "1 Source/Brightness Correction Center/Anime Nose/Nose Dot.png",
+  "Nose/Nose Anime/Shadow.png": "1 Source/Nose/Nose Anime/Shadow.png",
+  "Skin Tone/1.png": {
+    "rgba": [
+      255,
+      234,
+      230,
+      255
+    ]
+  },
+  "Skin Tone/10.png": {
+    "rgba": [
+      154,
+      88,
+      68,
+      255
+    ]
+  },
+  "Skin Tone/11.png": {
+    "rgba": [
+      134,
+      72,
+      59,
+      255
+    ]
+  },
+  "Skin Tone/12.png": {
+    "rgba": [
+      128,
+      70,
+      53,
+      255
+    ]
+  },
+  "Skin Tone/13.png": {
+    "rgba": [
+      121,
+      77,
+      68,
+      255
+    ]
+  },
+  "Skin Tone/14.png": {
+    "rgba": [
+      110,
+      61,
+      48,
+      255
+    ]
+  },
+  "Skin Tone/15.png": {
+    "rgba": [
+      81,
+      42,
+      33,
+      255
+    ]
+  },
+  "Skin Tone/16.png": {
+    "rgba": [
+      62,
+      35,
+      29,
+      255
+    ]
+  },
+  "Skin Tone/2.png": {
+    "rgba": [
+      255,
+      221,
+      215,
+      255
+    ]
+  },
+  "Skin Tone/3.png": {
+    "rgba": [
+      244,
+      203,
+      191,
+      255
+    ]
+  },
+  "Skin Tone/4.png": {
+    "rgba": [
+      237,
+      188,
+      171,
+      255
+    ]
+  },
+  "Skin Tone/5.png": {
+    "rgba": [
+      227,
+      168,
+      148,
+      255
+    ]
+  },
+  "Skin Tone/6.png": {
+    "rgba": [
+      221,
+      151,
+      124,
+      255
+    ]
+  },
+  "Skin Tone/7.png": {
+    "rgba": [
+      207,
+      146,
+      124,
+      255
+    ]
+  },
+  "Skin Tone/8.png": {
+    "rgba": [
+      188,
+      122,
+      100,
+      255
+    ]
+  },
+  "Skin Tone/9.png": {
+    "rgba": [
+      169,
+      104,
+      84,
+      255
+    ]
+  },
+  "Skin Tone/Center Lighten - Keep on Top.png": "1 Source/Skin Tone/Center Lighten - Keep on Top.png",
+  "UV.png": "1 Source/UV.png",
+  "Brightness Correction Center/Male Lips/Lip Shadow.png": "1 Source/Brightness Correction Center/Male Lips/Lip Shadow.png",
+  "Brightness Correction Center/Male Lips/Mouth.png": "1 Source/Lips/Glossy/Mouth.png",
+  "Lips/Male Lips/Lip Shadow.png": "1 Source/Lips/Male Lips/Lip Shadow.png",
+  "Lips/Male Lips/Mouth.png": "1 Source/Lips/Glossy/Mouth.png"
+}

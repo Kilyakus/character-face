@@ -1,0 +1,696 @@
+{
+  "Border.png": {
+    "source": "1 Source/Border.png",
+    "alpha": "Alpha/Border.png"
+  },
+  "Brightness Correction Center/Anime Nose/Nose Dot.png": {
+    "source": "1 Source/Brightness Correction Center/Anime Nose/Nose Dot.png",
+    "alpha": "Alpha/Brightness Correction Center/Anime Nose/Nose Dot.png"
+  },
+  "Brightness Correction Center/Bottom Lash Line.png": {
+    "source": "1 Source/Brightness Correction Center/Bottom Lash Line.png",
+    "alpha": "Alpha/Brightness Correction Center/Bottom Lash Line.png"
+  },
+  "Brightness Correction Center/Eye Bag Crease.png": {
+    "source": "1 Source/Brightness Correction Center/Eye Bag Crease.png",
+    "alpha": "Alpha/Brightness Correction Center/Eye Bag Crease.png"
+  },
+  "Brightness Correction Center/Eye Creases.png": {
+    "source": "1 Source/Brightness Correction Center/Eye Creases.png",
+    "alpha": "Alpha/Brightness Correction Center/Eye Creases.png"
+  },
+  "Brightness Correction Center/Eyelash.png": {
+    "source": "1 Source/Brightness Correction Center/Eyelash.png",
+    "alpha": "Alpha/Brightness Correction Center/Eyelash.png"
+  },
+  "Brightness Correction Center/Eyeliner.png": {
+    "source": "1 Source/Brightness Correction Center/Eyeliner.png",
+    "alpha": "Alpha/Brightness Correction Center/Eyeliner.png"
+  },
+  "Brightness Correction Center/Glossy Lips/Lips Copy.png": {
+    "source": "1 Source/Brightness Correction Center/Glossy Lips/Lips Copy.png",
+    "alpha": "Alpha/Brightness Correction Center/Glossy Lips/Lips Copy.png"
+  },
+  "Brightness Correction Center/Glossy Lips/Mouth Copy.png": {
+    "source": "1 Source/Brightness Correction Center/Glossy Lips/Mouth Copy.png",
+    "alpha": "Alpha/Brightness Correction Center/Glossy Lips/Mouth Copy.png"
+  },
+  "Brightness Correction Center/Glossy Lips/Upper Lip Copy.png": {
+    "source": "1 Source/Brightness Correction Center/Glossy Lips/Upper Lip Copy.png",
+    "alpha": "Alpha/Brightness Correction Center/Glossy Lips/Upper Lip Copy.png"
+  },
+  "Brightness Correction Center/Regualar Nose/Nose.png": {
+    "source": "1 Source/Brightness Correction Center/Regualar Nose/Nose.png",
+    "alpha": "Alpha/Brightness Correction Center/Regualar Nose/Nose.png"
+  },
+  "Brightness Correction Center/Regualar Nose/Nostril.png": {
+    "source": "1 Source/Brightness Correction Center/Regualar Nose/Nostril.png",
+    "alpha": "Alpha/Brightness Correction Center/Regualar Nose/Nostril.png"
+  },
+  "Brightness Correction Center/Upper Lip.png": {
+    "source": "1 Source/Brightness Correction Center/Glossy Lips/Upper Lip Copy.png",
+    "alpha": "Alpha/Brightness Correction Center/Glossy Lips/Upper Lip Copy.png"
+  },
+  "Emotes/Anger.png": {
+    "source": "1 Source/Emotes/Anger.png",
+    "alpha": "Alpha/Emotes/Anger.png"
+  },
+  "Emotes/Flower/Border.png": {
+    "source": "1 Source/Emotes/Flower/Border.png",
+    "alpha": "Alpha/Emotes/Flower/Border.png"
+  },
+  "Emotes/Flower/Flower.png": {
+    "source": "1 Source/Emotes/Flower/Flower.png",
+    "alpha": "Alpha/Emotes/Flower/Flower.png"
+  },
+  "Emotes/Flower/Grad.png": {
+    "source": "1 Source/Emotes/Flower/Grad.png",
+    "alpha": "Alpha/Emotes/Flower/Grad.png"
+  },
+  "Emotes/Heart/Border.png": {
+    "source": "1 Source/Emotes/Heart/Border.png",
+    "alpha": "Alpha/Emotes/Heart/Border.png"
+  },
+  "Emotes/Heart/Grad.png": {
+    "source": "1 Source/Emotes/Heart/Grad.png",
+    "alpha": "Alpha/Emotes/Heart/Grad.png"
+  },
+  "Emotes/Heart/Heart.png": {
+    "source": "1 Source/Emotes/Heart/Heart.png",
+    "alpha": "Alpha/Emotes/Heart/Heart.png"
+  },
+  "Emotes/Quest Blush.png": {
+    "source": "1 Source/Emotes/Quest Blush.png",
+    "alpha": "Alpha/Emotes/Quest Blush.png"
+  },
+  "Emotes/Star/Border.png": {
+    "source": "1 Source/Emotes/Star/Border.png",
+    "alpha": "Alpha/Emotes/Star/Border.png"
+  },
+  "Emotes/Star/Grad.png": {
+    "source": "1 Source/Emotes/Star/Grad.png",
+    "alpha": "Alpha/Emotes/Star/Grad.png"
+  },
+  "Emotes/Star/Star.png": {
+    "source": "1 Source/Emotes/Star/Star.png",
+    "alpha": "Alpha/Emotes/Star/Star.png"
+  },
+  "Emotes/Sweat/Highlight 1.png": {
+    "source": "1 Source/Emotes/Sweat/Highlight 1.png",
+    "alpha": "Alpha/Emotes/Sweat/Highlight 1.png"
+  },
+  "Emotes/Sweat/Highlight.png": {
+    "source": "1 Source/Emotes/Sweat/Highlight.png",
+    "alpha": "Alpha/Emotes/Sweat/Highlight.png"
+  },
+  "Emotes/Sweat/Layer 1.png": {
+    "source": "1 Source/Emotes/Sweat/Layer 1.png",
+    "alpha": "Alpha/Emotes/Sweat/Layer 1.png"
+  },
+  "Emotes/Sweat/Shadow 1.png": {
+    "source": "1 Source/Emotes/Sweat/Shadow 1.png",
+    "alpha": "Alpha/Emotes/Sweat/Shadow 1.png"
+  },
+  "Emotes/Sweat/Shadow Border.png": {
+    "source": "1 Source/Emotes/Sweat/Shadow Border.png",
+    "alpha": "Alpha/Emotes/Sweat/Shadow Border.png"
+  },
+  "Emotes/Sweat/Shadow.png": {
+    "source": "1 Source/Emotes/Sweat/Shadow.png",
+    "alpha": "Alpha/Emotes/Sweat/Shadow.png"
+  },
+  "Emotes/Swirl.png": {
+    "source": "1 Source/Emotes/Swirl.png",
+    "alpha": "Alpha/Emotes/Swirl.png"
+  },
+  "Eyebrow - Eye Creases/Eye Crase.png": {
+    "source": "1 Source/Eyebrow - Eye Creases/Eye Crase.png",
+    "alpha": "Alpha/Eyebrow - Eye Creases/Eye Crase.png"
+  },
+  "Eyebrow - Eye Creases/Eyebrow Detail.png": {
+    "source": "1 Source/Eyebrow - Eye Creases/Eyebrow Detail.png",
+    "alpha": "Alpha/Eyebrow - Eye Creases/Eyebrow Detail.png"
+  },
+  "Eyebrow - Eye Creases/Eyebrow.png": {
+    "source": "1 Source/Eyebrow - Eye Creases/Eyebrow.png",
+    "alpha": "Alpha/Eyebrow - Eye Creases/Eyebrow.png"
+  },
+  "Eyebrow - Eye Creases/Eyelid Crease.png": {
+    "source": "1 Source/Eyebrow - Eye Creases/Eyelid Crease.png",
+    "alpha": "Alpha/Eyebrow - Eye Creases/Eyelid Crease.png"
+  },
+  "Eyebrow - Eye Creases/Gradient.png": {
+    "source": "1 Source/Eyebrow - Eye Creases/Gradient.png",
+    "alpha": "Alpha/Eyebrow - Eye Creases/Gradient.png"
+  },
+  "Eyelash/Colored Inner Lash.png": {
+    "source": "1 Source/Eyelash/Colored Inner Lash.png",
+    "alpha": "Alpha/Eyelash/Colored Inner Lash.png"
+  },
+  "Eyelash/Dark.png": {
+    "source": "1 Source/Eyelash/Dark.png",
+    "alpha": "Alpha/Eyelash/Colored Inner Lash.png"
+  },
+  "Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Inner Lash Copy.png": {
+    "source": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Inner Lash Copy.png",
+    "alpha": "Alpha/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Inner Lash Copy.png"
+  },
+  "Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Darker Copy.png": {
+    "source": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Darker Copy.png",
+    "alpha": "Alpha/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Darker Copy.png"
+  },
+  "Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Lighter Copy.png": {
+    "source": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Lighter Copy.png",
+    "alpha": "Alpha/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Lighter Copy.png"
+  },
+  "Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/_mask.png": {
+    "source": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/_mask.png",
+    "constant": 255,
+    "control": "Control/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/_mask.png"
+  },
+  "Eyelash/Gradient - Enable One Folder/Gradient - No Glow/Inner Lash Copy 2.png": {
+    "source": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - No Glow/Inner Lash Copy 2.png",
+    "alpha": "Alpha/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Inner Lash Copy.png"
+  },
+  "Eyelash/Gradient - Enable One Folder/Gradient - No Glow/Lash Darker Copy 2.png": {
+    "source": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - No Glow/Lash Darker Copy 2.png",
+    "alpha": "Alpha/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Darker Copy.png"
+  },
+  "Eyelash/Gradient - Enable One Folder/Gradient - No Glow/Lash Lighter Copy 2.png": {
+    "source": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - No Glow/Lash Lighter Copy 2.png",
+    "alpha": "Alpha/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Lighter Copy.png"
+  },
+  "Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/Inner Lash.png": {
+    "source": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Inner Lash Copy.png",
+    "alpha": "Alpha/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Inner Lash Copy.png"
+  },
+  "Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/Lash Darker.png": {
+    "source": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Darker Copy.png",
+    "alpha": "Alpha/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Darker Copy.png"
+  },
+  "Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/Lash Lighter.png": {
+    "source": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Lighter Copy.png",
+    "alpha": "Alpha/Eyelash/Gradient - Enable One Folder/Gradient - Corner Glow/Lash Lighter Copy.png"
+  },
+  "Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/_mask.png": {
+    "source": "1 Source/Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/_mask.png",
+    "constant": 255,
+    "control": "Control/Eyelash/Gradient - Enable One Folder/Gradient - Soft Glow/_mask.png"
+  },
+  "Eyelash/Highlight.png": {
+    "source": "1 Source/Eyelash/Highlight.png",
+    "alpha": "Alpha/Eyelash/Highlight.png"
+  },
+  "Eyelash/Red Tint.png": {
+    "source": "1 Source/Eyelash/Red Tint.png",
+    "alpha": "Alpha/Eyelash/Colored Inner Lash.png"
+  },
+  "Eyelash/Soft Glow Color.png": {
+    "source": "1 Source/Eyelash/Soft Glow Color.png",
+    "alpha": "Alpha/Eyelash/Soft Glow Color.png"
+  },
+  "Eyelash/White.png": {
+    "source": "1 Source/Eyelash/White.png",
+    "alpha": "Alpha/Eyelash/Colored Inner Lash.png"
+  },
+  "Eyelash/_mask.png": {
+    "source": "1 Source/Eyelash/_mask.png",
+    "constant": 255,
+    "control": "Control/Eyelash/_mask.png"
+  },
+  "Eyes - Color/Abbreviation.png": {
+    "source": "1 Source/Eyes - Color/Abbreviation.png",
+    "alpha": "Alpha/Eyes - Color/Abbreviation.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Black.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Black.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Blue.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Blue.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Bluish Purple.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Bluish Purple.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Brown Purple.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Brown Purple.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Brown.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Brown.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Deep Brown.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Deep Brown.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Golden.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Golden.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Green.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Green.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Magenta.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Magenta.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Purple.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Purple.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Red.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Red.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Sea Green.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Sea Green.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Turuoise.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Turuoise.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Twilight.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Twilight.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/White.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/White.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Yellow Green.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Yellow Green.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Amber.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Amber.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Black.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Black.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Blue.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Blue.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Bluish Purple.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Bluish Purple.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Brown Purple.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Brown Purple.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Brown.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Brown.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Deep Brown.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Deep Brown.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Golden.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Golden.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Green.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Green.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Magenta.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Magenta.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Purple.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Purple.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Red.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Red.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Sea Green.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Sea Green.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Turuoise.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Turuoise.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Twilight.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Twilight.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/White.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/White.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Yellow Green.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Colors 2/Yellow Green.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Bottom Glow.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Bottom Glow.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Bottom Glow.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Detail Inner (2).png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Detail Inner (2).png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Detail Inner (2).png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Detail Inner.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Detail Inner.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Detail Inner.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Highlight Reflections.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Highlight Reflections.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Highlight Reflections.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Outline.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Outline.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Outline.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Red Glow.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Red Glow.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Red Glow.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Tiny Highlight.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Tiny Highlight.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Tiny Highlight.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Top Glow.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Top Glow.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Top Glow.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Top Highlight.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Top Highlight.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Details - Keep on Top/Top Highlight.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/Gradient - Keep at bottom.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/Gradient - Keep at bottom.png",
+    "alpha": "Alpha/Eyes - Color/Eye Colors - Enable one at a time/Colors 1/Amber.png"
+  },
+  "Eyes - Color/Eye Colors - Enable one at a time/_mask.png": {
+    "source": "1 Source/Eyes - Color/Eye Colors - Enable one at a time/_mask.png",
+    "constant": 255,
+    "control": "Control/Eyes - Color/Eye Colors - Enable one at a time/_mask.png"
+  },
+  "Eyes - Color/Eye Whites Shadow.png": {
+    "source": "1 Source/Eyes - Color/Eye Whites Shadow.png",
+    "alpha": "Alpha/Eyes - Color/Eye Whites Shadow.png"
+  },
+  "Eyes - Color/Eye Whites.png": {
+    "source": "1 Source/Eyes - Color/Eye Whites.png",
+    "alpha": "Alpha/Eyes - Color/Eye Whites.png"
+  },
+  "Eyes - Color/Highlights.png": {
+    "source": "1 Source/Eyes - Color/Highlights.png",
+    "alpha": "Alpha/Eyes - Color/Highlights.png"
+  },
+  "Eyes - Color/_mask.png": {
+    "source": "1 Source/Eyes - Color/_mask.png",
+    "constant": 255,
+    "control": "Control/Eyes - Color/_mask.png"
+  },
+  "Face Shadow Control/Darker.png": {
+    "source": "1 Source/Face Shadow Control/Darker.png",
+    "constant": 255
+  },
+  "Face Shadow Control/Darkest.png": {
+    "source": "1 Source/Face Shadow Control/Darkest.png",
+    "constant": 255
+  },
+  "Face Shadow Control/Eyebrow Shadow.png": {
+    "source": "1 Source/Face Shadow Control/Eyebrow Shadow.png",
+    "alpha": "Alpha/Face Shadow Control/Eyebrow Shadow.png"
+  },
+  "Face Shadow Control/Eyelid Shadow.png": {
+    "source": "1 Source/Face Shadow Control/Eyelid Shadow.png",
+    "alpha": "Alpha/Face Shadow Control/Eyelid Shadow.png"
+  },
+  "Face Shadow Control/Lighter.png": {
+    "source": "1 Source/Face Shadow Control/Lighter.png",
+    "constant": 255
+  },
+  "Face Shadow Control/Lightest.png": {
+    "source": "1 Source/Face Shadow Control/Lightest.png",
+    "constant": 255
+  },
+  "Face Shadow Control/Shadow.png": {
+    "source": "1 Source/Face Shadow Control/Shadow.png",
+    "alpha": "Alpha/Face Shadow Control/Shadow.png"
+  },
+  "Hairline.png": {
+    "source": "1 Source/Hairline.png",
+    "alpha": "Alpha/Hairline.png"
+  },
+  "Lips/Glossy/Highlight.png": {
+    "source": "1 Source/Lips/Glossy/Highlight.png",
+    "alpha": "Alpha/Lips/Glossy/Highlight.png"
+  },
+  "Lips/Glossy/Lips.png": {
+    "source": "1 Source/Brightness Correction Center/Glossy Lips/Lips Copy.png",
+    "alpha": "Alpha/Brightness Correction Center/Glossy Lips/Lips Copy.png"
+  },
+  "Lips/Glossy/Mouth.png": {
+    "source": "1 Source/Lips/Glossy/Mouth.png",
+    "alpha": "Alpha/Lips/Glossy/Mouth.png"
+  },
+  "Lips/Regular/Highlight.png": {
+    "source": "1 Source/Lips/Regular/Highlight.png",
+    "alpha": "Alpha/Lips/Regular/Highlight.png"
+  },
+  "Lips/Regular/Lip.png": {
+    "source": "1 Source/Lips/Regular/Lip.png",
+    "alpha": "Alpha/Lips/Regular/Lip.png"
+  },
+  "Maleup/Blush.png": {
+    "source": "1 Source/Maleup/Blush.png",
+    "alpha": "Alpha/Maleup/Blush.png"
+  },
+  "Maleup/Bottom Line.png": {
+    "source": "1 Source/Maleup/Bottom Line.png",
+    "alpha": "Alpha/Brightness Correction Center/Bottom Lash Line.png"
+  },
+  "Maleup/Eye Shadow Corner.png": {
+    "source": "1 Source/Maleup/Eye Shadow Corner.png",
+    "alpha": "Alpha/Maleup/Eye Shadow Corner.png"
+  },
+  "Maleup/Eye Shadow Full.png": {
+    "source": "1 Source/Maleup/Eye Shadow Full.png",
+    "alpha": "Alpha/Maleup/Eye Shadow Full.png"
+  },
+  "Maleup/Eyebag.png": {
+    "source": "1 Source/Maleup/Eyebag.png",
+    "alpha": "Alpha/Brightness Correction Center/Eye Bag Crease.png"
+  },
+  "Maleup/Eyelid Shine.png": {
+    "source": "1 Source/Maleup/Eyelid Shine.png",
+    "alpha": "Alpha/Maleup/Eyelid Shine.png"
+  },
+  "Maleup/Eyeliner.png": {
+    "source": "1 Source/Maleup/Eyeliner.png",
+    "alpha": "Alpha/Brightness Correction Center/Eyeliner.png"
+  },
+  "Maleup/Highlight.png": {
+    "source": "1 Source/Maleup/Highlight.png",
+    "alpha": "Alpha/Maleup/Highlight.png"
+  },
+  "Masks/Background.png": {
+    "source": "1 Source/Masks/Background.png",
+    "constant": 255,
+    "control": "Control/Masks/Background.png"
+  },
+  "Masks/Eye Emission Mask.png": {
+    "source": "1 Source/Masks/Eye Emission Mask.png",
+    "alpha": "Alpha/Masks/Eye Emission Mask.png",
+    "control": "Control/Masks/Eye Emission Mask.png"
+  },
+  "Masks/Eye Hue Mask.png": {
+    "source": "1 Source/Masks/Eye Hue Mask.png",
+    "alpha": "Alpha/Masks/Eye Hue Mask.png",
+    "control": "Control/Masks/Eye Hue Mask.png"
+  },
+  "Masks/Glitter Mask.png": {
+    "source": "1 Source/Masks/Glitter Mask.png",
+    "alpha": "Alpha/Masks/Glitter Mask.png",
+    "control": "Control/Masks/Glitter Mask.png"
+  },
+  "Masks/Lip Shine.png": {
+    "source": "1 Source/Masks/Lip Shine.png",
+    "alpha": "Alpha/Masks/Lip Shine.png",
+    "control": "Control/Masks/Lip Shine.png"
+  },
+  "Masks/Outline Mask.png": {
+    "source": "1 Source/Masks/Outline Mask.png",
+    "alpha": "Alpha/Masks/Outline Mask.png",
+    "control": "Control/Masks/Outline Mask.png"
+  },
+  "Masks/Rim Mask Highlight.png": {
+    "source": "1 Source/Masks/Rim Mask Highlight.png",
+    "alpha": "Alpha/Masks/Rim Mask Highlight.png",
+    "control": "Control/Masks/Rim Mask Highlight.png"
+  },
+  "Masks/Rim Mask.png": {
+    "source": "1 Source/Masks/Rim Mask.png",
+    "alpha": "Alpha/Masks/Rim Mask.png",
+    "control": "Control/Masks/Rim Mask.png"
+  },
+  "Mouth/Highlight.png": {
+    "source": "1 Source/Mouth/Highlight.png",
+    "alpha": "Alpha/Mouth/Highlight.png"
+  },
+  "Mouth/Inner Mouth.png": {
+    "source": "1 Source/Mouth/Inner Mouth.png",
+    "alpha": "Alpha/Mouth/Inner Mouth.png"
+  },
+  "Mouth/Shadow.png": {
+    "source": "1 Source/Mouth/Shadow.png",
+    "alpha": "Alpha/Mouth/Shadow.png"
+  },
+  "Mouth/Teeth.png": {
+    "source": "1 Source/Mouth/Teeth.png",
+    "alpha": "Alpha/Mouth/Teeth.png"
+  },
+  "Mouth/Tongue.png": {
+    "source": "1 Source/Mouth/Tongue.png",
+    "alpha": "Alpha/Mouth/Tongue.png"
+  },
+  "Nose/Nose/Highlight.png": {
+    "source": "1 Source/Nose/Nose/Highlight.png",
+    "alpha": "Alpha/Nose/Nose/Highlight.png"
+  },
+  "Nose/Nose/Nostril.png": {
+    "source": "1 Source/Nose/Nose/Nostril.png",
+    "alpha": "Alpha/Brightness Correction Center/Regualar Nose/Nostril.png"
+  },
+  "Nose/Nose/Shadow 1.png": {
+    "source": "1 Source/Nose/Nose/Shadow 1.png",
+    "alpha": "Alpha/Brightness Correction Center/Regualar Nose/Nose.png"
+  },
+  "Nose/Nose/Shadow.png": {
+    "source": "1 Source/Nose/Nose/Shadow.png",
+    "alpha": "Alpha/Nose/Nose/Shadow.png"
+  },
+  "Nose/Nose Anime/Highlight.png": {
+    "source": "1 Source/Nose/Nose Anime/Highlight.png",
+    "alpha": "Alpha/Nose/Nose Anime/Highlight.png"
+  },
+  "Nose/Nose Anime/Nose Dot.png": {
+    "source": "1 Source/Brightness Correction Center/Anime Nose/Nose Dot.png",
+    "alpha": "Alpha/Brightness Correction Center/Anime Nose/Nose Dot.png"
+  },
+  "Nose/Nose Anime/Shadow.png": {
+    "source": "1 Source/Nose/Nose Anime/Shadow.png",
+    "alpha": "Alpha/Nose/Nose Anime/Shadow.png"
+  },
+  "Skin Tone/1.png": {
+    "constant": 255
+  },
+  "Skin Tone/10.png": {
+    "constant": 255
+  },
+  "Skin Tone/11.png": {
+    "constant": 255
+  },
+  "Skin Tone/12.png": {
+    "constant": 255
+  },
+  "Skin Tone/13.png": {
+    "constant": 255
+  },
+  "Skin Tone/14.png": {
+    "constant": 255
+  },
+  "Skin Tone/15.png": {
+    "constant": 255
+  },
+  "Skin Tone/16.png": {
+    "constant": 255
+  },
+  "Skin Tone/2.png": {
+    "constant": 255
+  },
+  "Skin Tone/3.png": {
+    "constant": 255
+  },
+  "Skin Tone/4.png": {
+    "constant": 255
+  },
+  "Skin Tone/5.png": {
+    "constant": 255
+  },
+  "Skin Tone/6.png": {
+    "constant": 255
+  },
+  "Skin Tone/7.png": {
+    "constant": 255
+  },
+  "Skin Tone/8.png": {
+    "constant": 255
+  },
+  "Skin Tone/9.png": {
+    "constant": 255
+  },
+  "Skin Tone/Center Lighten - Keep on Top.png": {
+    "source": "1 Source/Skin Tone/Center Lighten - Keep on Top.png",
+    "alpha": "Alpha/Skin Tone/Center Lighten - Keep on Top.png"
+  },
+  "UV.png": {
+    "source": "1 Source/UV.png",
+    "alpha": "Alpha/UV.png"
+  },
+  "Brightness Correction Center/Male Lips/Lip Shadow.png": {
+    "source": "1 Source/Brightness Correction Center/Male Lips/Lip Shadow.png",
+    "alpha": "Alpha/Brightness Correction Center/Male Lips/Lip Shadow.png"
+  },
+  "Brightness Correction Center/Male Lips/Mouth.png": {
+    "source": "1 Source/Lips/Glossy/Mouth.png",
+    "alpha": "Alpha/Lips/Glossy/Mouth.png"
+  },
+  "Lips/Male Lips/Lip Shadow.png": {
+    "source": "1 Source/Lips/Male Lips/Lip Shadow.png",
+    "alpha": "Alpha/Lips/Male Lips/Lip Shadow.png"
+  },
+  "Lips/Male Lips/Mouth.png": {
+    "source": "1 Source/Lips/Glossy/Mouth.png",
+    "alpha": "Alpha/Lips/Glossy/Mouth.png"
+  },
+  "Emotes/Starlight Transparent 1.png": {
+    "source": "1 Source/Emotes/Starlight Transparent 1.png",
+    "alpha": "Alpha/Emotes/Starlight Transparent 1.png"
+  },
+  "Masks/Emote Matcap Mask.png": {
+    "source": "1 Source/Masks/Emote Matcap Mask.png",
+    "constant": 255,
+    "control": "Control/Masks/Emote Matcap Mask.png"
+  },
+  "Matcap/Toon Lipgloss Matcap.png": {
+    "source": "1 Source/Matcap/Toon Lipgloss Matcap.png",
+    "constant": 255
+  },
+  "Matcap/Toon Tear Matcap.png": {
+    "source": "1 Source/Matcap/Toon Tear Matcap.png",
+    "constant": 255
+  },
+  "Normals/Tear Normal.png": {
+    "source": "1 Source/Normals/Tear Normal.png",
+    "constant": 255
+  },
+  "Normals/Teardrop Normal.png": {
+    "source": "1 Source/Normals/Teardrop Normal.png",
+    "constant": 255
+  },
+  "Normals/Tongue Normal UV1.png": {
+    "source": "1 Source/Normals/Tongue Normal UV1.png",
+    "constant": 255
+  }
+}
