@@ -11,6 +11,9 @@ def byte(x):return Image.fromarray(np.clip(np.rint(x*255),0,255).astype('uint8')
 def composite(dst,layer,mode='norm',strength=255,clip=None):
  box=layer.getbbox()
  if not box:return
+ for y0 in range(box[1],box[3],96):
+  blend_band(dst,layer,mode,strength,clip,(box[0],y0,box[2],min(box[3],y0+96)))
+def blend_band(dst,layer,mode,strength,clip,box):
  s=arrays(layer.crop(box));d=arrays(dst.crop(box));x,y=d[:,:,:3],s[:,:,:3];a,b=d[:,:,3:],s[:,:,3:]*np.float32(strength/255)
  if clip is not None:b*=arrays(clip.crop(box))[:,:,None]
  if mode=='mul':mix=x*y
@@ -93,6 +96,20 @@ def masks(m):
  for i,(name,strength) in enumerate(zip(names,[26,255,110,255,255,255,128,153,255,255,51,89,89,255,64,255,255,112])):
   layer=get(name) if name else Image.open(d/'Shading.png');layer.putalpha(layer.getchannel('A').point(lambda x:round(x*strength/255)));png(layer,d/'SkinStack'/('%02d.png'%i))
  (d/'Shading.png').unlink();(d/'SkinStack/Order.json').write_text(json.dumps(names,indent=2))
+ # Material variants, kept outside the default compositing stack.
+ from copy import deepcopy
+ spec=load(layout/'Stack.json');base=Image.new('RGBA',size,(255,234,230,255));E='Eyes - Color/Eye Colors - Enable one at a time/';H=E+'Details - Keep on Top/'
+ eyes=deepcopy(spec[7]);eyes['nodes'][-1]['nodes'][1]['nodes'][0]['name']=E+'Colors 2/Blue'
+ def light(im):return Image.fromarray(np.asarray(im)[:,:,:3].max(2))
+ def lashes(style,suffix):
+  layer=deepcopy(spec[6]);g=layer['nodes'][1]['nodes'][0];folder='Eyelash/Gradient - Enable One Folder/Gradient - '+style+'/'
+  for z in g['nodes']:z['name']=folder+z['name'].split('/')[-1]+suffix
+  g['mask']=folder+'_mask.png' if folder+'_mask.png' in idx else None
+  return stack([layer],base.copy()).convert('L')
+ opts=[light(stack([eyes],base.copy())),alpha(H+'Outline'),ImageChops.lighter(alpha(H+'Bottom Glow'),alpha(H+'Top Glow')),ImageChops.lighter(alpha(H+'Top Highlight'),alpha(H+'Tiny Highlight')),alpha('Mouth/Teeth'),alpha('Mouth/Tongue'),lashes('No Glow',' Copy 2'),lashes('Corner Glow',' Copy'),alpha('Masks/Lip Shine'),alpha('Nose/Nose Anime/Shadow'),alpha('Nose/Nose Anime/Nose Dot'),alpha('Nose/Nose Anime/Highlight')]
+ for name,im in zip(variants,opts):png(im,m/'Variants'/(name+'.png'))
+
+variants='IrisB Outline Glow Highlights Teeth Tongue NoGlow CornerGlow LipShine NoseShadow NoseDot NoseLight'.split()
 def runtime(m,r):
  d=m/'Details';c=m/'Compiled';atlas=Image.new('RGB',(4096,4096));checks=[]
  for key,v in load(m/'Atlas.json').items():
@@ -114,6 +131,11 @@ def runtime(m,r):
   if i<16:psd.paste(layer.resize((768,768)),(i%4*768,i//4*768))
   else:png(layer,r/('lip15%d.png'%(i-16)))
  png(psd,r/'PSD0.png');print('Verified atlas channels:',len(checks))
+ atlas=Image.new('RGB',(4096,4096))
+ for j in range(4):
+  tile=Image.merge('RGB',[Image.open(m/'Variants'/(n+'.png')) for n in variants[j*3:j*3+3]]);atlas.paste(tile,(2048*(j%2),2048*(j//2)))
+ png(atlas,r/'Variants.png')
+
 if __name__=='__main__':
  mode=sys.argv[1] if len(sys.argv)>1 else 'all';assert mode in ('all','runtime');M=T/'2 Masks';R=T/'3 Runtime'
  with tempfile.TemporaryDirectory(dir=T) as work:

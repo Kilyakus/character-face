@@ -692,5 +692,9 @@
   "Normals/Tongue Normal UV1.png": {
     "source": "1 Source/Normals/Tongue Normal UV1.png",
     "constant": 255
+  },
+  "Emotes/Tear Coverage.png": {
+    "source": "1 Source/Emotes/Tear Coverage.png",
+    "constant": 255
   }
 }
