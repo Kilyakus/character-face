@@ -65,7 +65,7 @@ def masks(m):
  f=ImageChops.lighter(shapes['LashShape'],shapes['BrowShape']);feature=np.asarray(f)>0
  face=ImageChops.subtract(shapes['Face'],shapes['Ears']);face=ImageChops.subtract(face,alpha('Eyes - Color/Eye Whites').filter(ImageFilter.MaxFilter(11)))
  # Keep only the main UV island; preserve mouth, sclera and other distinct islands.
- face=ImageChops.subtract(face,alpha('Border'));png(face,m/'Shape/FaceArea.png')
+ face=ImageChops.subtract(face,alpha('Border'));face.paste(0,mask=alpha('Mouth/Inner Mouth').point(lambda a:255 if a else 0));png(face,m/'Shape/FaceArea.png')
  eye=ImageChops.multiply(shapes['Eyes'],alpha('Masks/Eye Hue Mask'));l,r=eye.copy(),eye.copy();l.paste(0,(0,0,1024,2048));r.paste(0,(1024,0,2048,2048))
  intensity=art.convert('L');edge=np.clip((np.asarray(art)[:,:,0].astype(float)-42)/125,0,1);edge=(1-(1-edge)**2)*feature
  for n in ['Eyelash/Dark','Eyebrow - Eye Creases/Eyebrow','Eyebrow - Eye Creases/Eyelid Crease','Eyebrow - Eye Creases/Eye Crase']:
@@ -97,6 +97,15 @@ def masks(m):
  for i,(name,strength) in enumerate(zip(names,[26,255,110,255,255,255,128,153,255,255,51,89,89,255,64,255,255,112])):
   layer=get(name) if name else Image.open(d/'Shading.png');layer.putalpha(layer.getchannel('A').point(lambda x:round(x*strength/255)));png(layer,d/'SkinStack'/('%02d.png'%i))
  (d/'Shading.png').unlink();(d/'SkinStack/Order.json').write_text(json.dumps(names,indent=2))
+ # Darkest: strongest blue-channel attenuation becomes opacity.
+ group=load(layout/'Stack.json')[1];group['nodes'][1]['name']='Face Shadow Control/Darkest'
+ layer=stack(group['nodes'],Image.new('RGBA',size))
+ mask=layer.getchannel('B').point(lambda b:min(255,round((255-b)*255/125)))
+ png(mask,d/'SkinStack/01.png')
+ png(ImageChops.multiply(alpha('Hairline'),face),m/'Lighting/Hairline.png')
+ for style in ['White','Colored Inner Lash']:
+  layer=get('Eyelash/'+style);assert layer.getchannel('A').tobytes()==alpha('Eyelash/Dark').tobytes()
+  png(layer.convert('RGB'),m/'Lighting'/(style+'.png'))
  # Material variants, kept outside the default compositing stack.
  from copy import deepcopy
  spec=load(layout/'Stack.json');base=Image.new('RGBA',size,(255,234,230,255));E='Eyes - Color/Eye Colors - Enable one at a time/';H=E+'Details - Keep on Top/'
@@ -126,16 +135,58 @@ def runtime(m,r):
  for key,box in load(d/'Parts.json').items():value.paste(Image.open(d/'Parts'/(key+'.png')),box,Image.open(m/'Shape/Parts'/(key+'.png')))
  pig=Image.open(d/'Pigment.png');feat=Image.open(d/'Features.png');skin=Image.open(d/'Skin.png');iris=Image.open(d/'Iris.png');tone=Image.open(d/'Tone.png');opacity=Image.open(c/'SurfaceOpacity.png')
  preview=Image.fromarray(np.rint(arrays(pig)*np.asarray(value)[:,:,None]).astype('uint8'));preview.putalpha(opacity);png(preview,r/'Preview.png');pig.paste('white',mask=iris);pig.paste('white',mask=feat);pig.paste('white',mask=skin);png(pig,r/'Pigment.png');detail=value.copy();detail.paste(255,mask=skin);detail.paste(tone,mask=feat);out=Image.merge('RGBA',(detail,detail,detail,opacity));png(out,r/'Details.png')
- psd=Image.new('RGBA',(3072,3072))
+
  for i in range(18):
   layer=Image.open(d/'SkinStack'/('%02d.png'%i))
-  if i<16:psd.paste(layer.resize((768,768)),(i%4*768,i//4*768))
+  if i==1:
+   gray=layer.convert('RGB');gray.putalpha(255);layer=gray
+  if layer.size!=size:raise ValueError(str(i))
+  if i<16:
+   if i%4==0:psd=Image.new('RGBA',(4096,4096))
+   psd.paste(layer,(i%2*2048,i%4//2*2048))
+   if i%4==3:png(psd,r/('PSD%d.png'%(i//4)));del psd
   else:png(layer,r/('lip15%d.png'%(i-16)))
- png(psd,r/'PSD0.png');print('Verified atlas channels:',len(checks))
+ print('Verified atlas channels:',len(checks))
  atlas=Image.new('RGB',(4096,4096))
  for j in range(4):
   tile=Image.merge('RGB',[Image.open(m/'Variants'/(n+'.png')) for n in variants[j*3:j*3+3]]);atlas.paste(tile,(2048*(j%2),2048*(j//2)))
  png(atlas,r/'Variants.png')
+
+ # RGB cells are independent of the alpha channel (full-resolution hairline).
+ packed=Image.new('RGBA',(4096,4096))
+ for j,name in enumerate(['White','Colored Inner Lash']):
+  tile=Image.open(m/'Lighting'/(name+'.png'));assert tile.size==size
+  packed.paste(tile,(j*2048,2048))
+ effects=[]
+ for name in ('Rim Mask','Rim Mask Highlight','Eye Emission Mask'):
+  key='Masks/'+name+'.png';entry=load(m/'Index.json')[key];lum=Image.open(m/entry['control']);alpha=Image.open(m/entry['alpha']);effects.append(ImageChops.multiply(lum,alpha))
+ packed.paste(Image.merge('RGBA',effects+[Image.open(m/'Lighting/Hairline.png')]),(0,0))
+ deco=[]
+ for name in ('Outline Mask','Glitter Mask'):
+  entry=load(m/'Index.json')['Masks/'+name+'.png'];lum=Image.open(m/entry['control']);alpha=Image.open(m/entry['alpha']);deco.append(ImageChops.multiply(lum,alpha))
+ packed.paste(Image.merge('RGB',deco+[Image.new('L',size)]),(2048,0))
+ # Lower left alpha: full-resolution specular mask on sweat geometry only.
+ info=load(m/'Index.json')['Emotes/Sweat/Highlight 1.png']
+ shine=Image.open(m/info['alpha']);assert shine.size==size
+ al=packed.getchannel('A');al.paste(shine,(0,2048));packed.putalpha(al)
+ png(packed,r/'Lighting.png')
+
+ # Runtime PNG: lossless storage only. Verify even RGB under zero alpha.
+ for path in sorted(r.glob('*.png')):
+  with Image.open(path) as original:
+   original.load();candidate=original
+   if path.name=='Details.png':
+    red,green,blue,opacity=original.split()
+    if red.tobytes()==green.tobytes()==blue.tobytes():candidate=Image.merge('LA',(red,opacity))
+   temp=path.with_suffix('.tmp')
+   candidate.save(temp,format='PNG',optimize=True)
+   with Image.open(temp) as decoded:
+    if original.size!=decoded.size:raise ValueError(path.name)
+    for top in range(0,original.height,128):
+     box=(0,top,original.width,min(top+128,original.height))
+     if original.crop(box).convert('RGBA').tobytes()!=decoded.crop(box).convert('RGBA').tobytes():raise ValueError(path.name)
+  if temp.stat().st_size<path.stat().st_size:temp.replace(path)
+  else:temp.unlink()
 
 if __name__=='__main__':
  mode=sys.argv[1] if len(sys.argv)>1 else 'all';assert mode in ('all','runtime');M=T/'2 Masks';R=T/'3 Runtime'
