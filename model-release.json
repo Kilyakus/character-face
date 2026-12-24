@@ -1,0 +1,9 @@
+{
+  "version": "3.9.32",
+  "sha256": {
+    "reference/models/head/FBX/Face.fbx": "45aa16aa3a5e162b3ea039204411f29799794a3a06f451aa6aebbd23a6142f11",
+    "reference/models/head/Blend/Face.blend": "377fb6ff63b48009063a4968ca7cb65253b141def3c65558eeb68c884f198b64",
+    "Face-Studio.html": "43831e39bc881e32c7d65f5874077da737473bd4360ca53bdc1c7a707f0a847a",
+    "reference/models/head/Textures/3 Runtime/SkinGrain.png": "a6f70194dbbd936594dc9e31c2be6ac01081b5946eaff982813c346caf3cb4d1"
+  }
+}

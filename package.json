@@ -1,6 +1,6 @@
 {
   "name": "character-face",
-  "version": "1.0.0",
+  "version": "3.9.32",
   "description": "Standalone anime-head plugin",
   "main": "src/index.js",
   "type": "module",
@@ -33,5 +33,6 @@
   },
   "engines": {
     "node": ">=20.19.0"
-  }
+  },
+  "modelVersion": "3.9.32"
 }
