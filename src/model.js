@@ -1,48 +1,61 @@
-import {AKII_VARIANTS,AKII_TEXTURES,AKII_DEFAULT_VARIANT} from './variants.js';
+import { FACE_ASSETS as assets } from './assets.js';
+import { buildFaceBindings } from './bindings.js';
 
-/** Host supplies Three.js and FBXLoader from the same Three.js version.
- * baseURL must point to the directory reference/models/akii/ and end in '/'.
- * In a browser, the host must expose those asset files as static URLs.
- */
-export function createAkiiModelBuilder(THREE,FBXLoader){
-  if(!THREE?.LoadingManager||typeof FBXLoader!=='function')throw new TypeError('Akii: provide THREE and FBXLoader from the same Three.js build');
-  return async function build({variant=AKII_DEFAULT_VARIANT,baseURL=new URL('../reference/models/akii/',import.meta.url),signal,fetchAsset=globalThis.fetch}={}){
-    const spec=AKII_VARIANTS.find(item=>item.id===variant);if(!spec)throw new Error(`Akii: unknown variant ${variant}`);
-    if(typeof fetchAsset!=='function')throw new TypeError('Akii: fetch is unavailable');
-    const base=new URL(String(baseURL),import.meta.url);if(!base.pathname.endsWith('/'))throw new Error('Akii: baseURL must end in /');
-    const asset=path=>new URL(path.split('/').map(encodeURIComponent).join('/'),base).href;
-    const abort=()=>{if(signal?.aborted)throw new DOMException('Akii loading aborted','AbortError')};abort();
-    const response=await fetchAsset(asset(spec.model),{signal});if(!response.ok)throw new Error(`Akii: model request failed (${response.status})`);
-    const bytes=await response.arrayBuffer();abort();if(bytes.byteLength<100||bytes.byteLength>16_000_000)throw new Error('Akii: invalid FBX size');
-    const manager=new THREE.LoadingManager(),missingTextures=new Set();
-    // The female FBX references Aki Female Head_NeckMerge.png, which is not in
-    // the supplied repository. Only that optional texture gets a white fallback;
-    // all other unknown texture names fail explicitly rather than loading an arbitrary path.
-    const fallback='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=';
-    manager.setURLModifier(path=>{
-      if(/^(blob:|data:)/i.test(path))return path;
-      const name=decodeURIComponent(path.split(/[\\/]/).pop()).toLowerCase();
-      const relative=AKII_TEXTURES[variant][name];
-      if(relative)return asset(relative);
-      if(variant==='female'&&name==='aki female head_neckmerge.png'){missingTextures.add(name);return fallback;}
-      throw new Error(`Akii: unknown referenced texture ${name}`);
+export function createFaceModelBuilder(THREE, FBXLoader) {
+  if (!THREE?.LoadingManager || typeof FBXLoader !== 'function') throw new TypeError('character-face: provide THREE and FBXLoader');
+  return async function build({baseURL = new URL('../reference/models/head/',import.meta.url),
+      fetchAsset = globalThis.fetch, signal, bytes, scale = 0.01} = {}) {
+    const base = new URL(baseURL,import.meta.url);
+    if (!base.pathname.endsWith('/')) throw Error('baseURL must end in /');
+    if (!(Number.isFinite(scale) && scale>0)) throw Error('Invalid scale');
+    signal?.throwIfAborted();
+    if (!bytes) {
+      const response = await fetchAsset(new URL(assets.model,base).href,{signal});
+      if (!response.ok) throw Error(`character-face: FBX HTTP ${response.status}`);
+      bytes = await response.arrayBuffer();
+    }
+    if (ArrayBuffer.isView(bytes)) bytes = bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength);
+    if (!(bytes instanceof ArrayBuffer) || new TextDecoder().decode(bytes.slice(0,18)) !== 'Kaydara FBX Binary') throw Error('character-face: expected binary FBX, check URL or Git LFS');
+    signal?.throwIfAborted();
+    const manager = new THREE.LoadingManager();
+    let started=false, finish, group, disposed=false;
+    const errors=[], ready = new Promise(resolve => { finish=resolve; });
+    manager.onStart=()=>{started=true;}; manager.onLoad=finish; manager.onError=url=>errors.push(url);
+    manager.setURLModifier(url=>{
+      const name=decodeURIComponent(url.split(/[\\/]/).pop());
+      const path=assets.textures.find(t=>t.endsWith('/'+name));
+      if (!path) throw Error(`character-face: unexpected texture ${name}`);
+      return new URL(path,base).href;
     });
-    let started=false,failed=false,finish;const texturesReady=new Promise(resolve=>finish=resolve);
-    manager.onStart=()=>{started=true};manager.onLoad=finish;manager.onError=()=>{failed=true};
-    let group;
-    const dispose=()=>{
-      if(!group)return;group.removeFromParent();const geometry=new Set(),materials=new Set(),textures=new Set(),skeletons=new Set();
-      group.traverse(n=>{if(n.geometry)geometry.add(n.geometry);if(n.skeleton)skeletons.add(n.skeleton);for(const m of Array.isArray(n.material)?n.material:n.material?[n.material]:[]){materials.add(m);for(const v of Object.values(m))if(v?.isTexture)textures.add(v)}});
-      for(const t of textures)t.dispose();for(const m of materials)m.dispose();for(const g of geometry)g.dispose();for(const s of skeletons)s.dispose();group=null;
-    };
-    try{
-      group=new FBXLoader(manager).parse(bytes,'');if(started)await texturesReady;abort();if(failed)throw new Error('Akii: failed to load texture');
-      let mesh=null;group.traverse(node=>{if(!mesh&&node.isSkinnedMesh&&node.name===spec.mesh)mesh=node});
-      const skeleton=mesh?.skeleton,head=skeleton?.bones.find(b=>b.isBone&&b.name==='Head');
-      if(!mesh||!head)throw new Error('Akii: FBX does not contain the expected skinned head and Head bone');
-      for(const material of Array.isArray(mesh.material)?mesh.material:[mesh.material])if(material?.map)material.map.colorSpace=THREE.SRGBColorSpace;
+    function dispose() {
+      if (disposed) return;
+      disposed=true;
+      const resources=new Set();
+      group?.removeFromParent();
+      group?.traverse(node=>{
+        if (!node.isMesh) return;
+        resources.add(node.geometry); resources.add(node.skeleton);
+        for (const mat of [node.material].flat()) {
+          resources.add(mat);
+          for (const val of Object.values(mat??{})) if (val?.isTexture) resources.add(val);
+        }
+      });
+      for (const resource of resources) resource?.dispose?.();
+    }
+    try {
+      group=new FBXLoader(manager).parse(bytes,'');
+      if (started) await ready;
+      signal?.throwIfAborted();
+      if (errors.length) throw Error('character-face: textures failed: '+errors.join(', '));
+      const mesh=group.getObjectByName('Body');
+      if (!mesh?.isSkinnedMesh) throw Error('character-face: expected skinned Body');
+      const skeleton=mesh.skeleton, {bindings,missingIds}=buildFaceBindings(skeleton);
+      if (missingIds.length) throw Error('character-face: missing bones '+missingIds.join(', '));
+      group.scale.multiplyScalar(scale);
+      group.name='character-face';
       group.updateMatrixWorld(true);
-      return {group,mesh,skeleton,bones:skeleton.bones,head,variant,missingTextures:[...missingTextures],dispose};
-    }catch(error){dispose();throw error;}
+      return {group,mesh,skeleton,bones:skeleton.bones,bindings,head:bindings.head.bone,
+        armature: skeleton.bones.find(b=>!b.parent?.isBone)?.parent,dispose};
+    } catch (err) { dispose(); throw err; }
   };
 }

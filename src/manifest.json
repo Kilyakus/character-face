@@ -1,14 +1,24 @@
 {
   "kind": "head",
-  "id": "character-face-akii",
-  "name": "Akii · standalone head plugin",
+  "id": "character-face",
+  "name": "Face",
   "entry": "character.js",
   "default": false,
-  "order": 3,
+  "order": 5,
   "api": {
     "entry": "index.js",
     "engineAgnostic": true,
-    "requires": ["three", "FBXLoader"],
-    "exports": ["createAkii", "buildAkiiModel", "AKII_VARIANTS", "AKII_BONE_MAP", "AKII_BONES", "buildAkiiBindings"]
+    "requires": [
+      "three",
+      "FBXLoader"
+    ],
+    "exports": [
+      "createFace",
+      "buildFaceModel",
+      "createFaceModelBuilder",
+      "FACE_BONE_MAP",
+      "buildFaceBindings",
+      "FACE_ASSETS"
+    ]
   }
 }

@@ -1,14 +1,14 @@
-import {createAkiiModelBuilder} from './model.js';
-import {AKII_VARIANTS,AKII_DEFAULT_VARIANT,AKII_TEXTURES} from './variants.js';
-import {AKII_BONE_MAP,AKII_BONES,findAkiiBone,buildAkiiBindings} from './bindings.js';
-export {createAkiiModelBuilder,AKII_VARIANTS,AKII_DEFAULT_VARIANT,AKII_TEXTURES,AKII_BONE_MAP,AKII_BONES,findAkiiBone,buildAkiiBindings};
-export const AKII_PLUGIN_ID='character-face-akii';
-export const AKII_VERSION='1.0.0';
-/** No engine, Three.js import, scene, or network access occurs on import. */
-export function createAkii({THREE=null,FBXLoader=null}={}){
-  return Object.freeze({id:AKII_PLUGIN_ID,version:AKII_VERSION,variants:AKII_VARIANTS,boneMap:AKII_BONE_MAP,
-    build(options={}){return createAkiiModelBuilder(THREE,FBXLoader)(options)},
-    bindings:buildAkiiBindings});
+import {createFaceModelBuilder} from './model.js';
+import {FACE_BONE_MAP, FACE_BONE_PARTS, buildFaceBindings, FacePartForBone} from './bindings.js';
+export * from './bindings.js';
+export * from './assets.js';
+export {createFaceModelBuilder};
+export const FACE_PLUGIN_ID='character-face', FACE_VERSION='1.0.0';
+export function createFace({THREE, FBXLoader, ...defaults}={}) {
+  const build=options=>createFaceModelBuilder(THREE,FBXLoader)({...defaults,...options});
+  return Object.freeze({id:FACE_PLUGIN_ID,version:FACE_VERSION,build,
+    async buildGroup(options){return (await build(options)).group;},
+    boneMap:FACE_BONE_MAP,boneParts:FACE_BONE_PARTS,bindings:buildFaceBindings,partForBone:FacePartForBone});
 }
-export function buildAkiiModel({THREE,FBXLoader,...options}={}){return createAkii({THREE,FBXLoader}).build(options)}
-export default Object.freeze({id:AKII_PLUGIN_ID,version:AKII_VERSION,create:createAkii,build:buildAkiiModel});
+export function buildFaceModel(options) { return createFace(options).build(); }
+export default Object.freeze({id:FACE_PLUGIN_ID,version:FACE_VERSION,create:createFace,build:buildFaceModel});

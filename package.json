@@ -9,7 +9,8 @@
     "./character": "./src/character.js",
     "./manifest": "./src/manifest.json",
     "./reference/*": "./reference/*",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./manifest.json": "./src/manifest.json"
   },
   "files": [
     "src/",
@@ -18,5 +19,19 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Kilyakus/character-face.git"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "peerDependencies": {
+    "three": ">=0.180.0 <1"
+  },
+  "peerDependenciesMeta": {
+    "three": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=20.19.0"
   }
 }
