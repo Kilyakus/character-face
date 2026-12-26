@@ -1,9 +1,9 @@
 {
-  "version": "3.9.32",
+  "version": "3.9.37",
   "sha256": {
-    "reference/models/head/FBX/Face.fbx": "45aa16aa3a5e162b3ea039204411f29799794a3a06f451aa6aebbd23a6142f11",
-    "reference/models/head/Blend/Face.blend": "377fb6ff63b48009063a4968ca7cb65253b141def3c65558eeb68c884f198b64",
-    "Face-Studio.html": "43831e39bc881e32c7d65f5874077da737473bd4360ca53bdc1c7a707f0a847a",
+    "reference/models/head/FBX/Face.fbx": "575f10a7f5952a6a2216f6ae0ba19d3fc60e64352c6d6fc89b5fb1f9472a0609",
+    "reference/models/head/Blend/Face.blend": "bb7a064f5a0feae6d65875a562b349db9fe36318f136ed66aed0d15296194184",
+    "Face-Studio.html": "c4bd2fa0d1f7220bf62e8b890bedec025a918bd676732f60dc307e4abca8d465",
     "reference/models/head/Textures/3 Runtime/SkinGrain.png": "a6f70194dbbd936594dc9e31c2be6ac01081b5946eaff982813c346caf3cb4d1"
   }
 }
